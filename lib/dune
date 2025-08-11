@@ -1,0 +1,9 @@
+(library
+ (name ocaml_calc))
+
+(menhir
+  (modules parser)
+
+  (flags --exn-carries-state --explain))
+
+(ocamllex lexer)
